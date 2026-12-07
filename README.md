@@ -16,6 +16,9 @@ I build **production GenAI systems**: RAG pipelines and multi-agent workflows th
 **[dq-guard](https://github.com/osama-fattah/dq-guard)**: declarative data-quality gates for batch pipelines. Define checks in YAML (nulls, duplicates, allowed codes, ranges, freshness) and stop a bad load before it reaches a dashboard or a model.
 Python · pandas · Airflow / CI gating
 
+**[pv-triage](https://github.com/osama-fattah/pv-triage)**: multi-agent pharmacovigilance case triage. LangGraph agents check case validity, code events, assess seriousness and expectedness, and set the 7/15-day reporting clock, with an audit trail and an evaluation gate that fails CI on any under-triaged case.
+LangGraph · pydantic · offline by default, optional Bedrock / Azure OpenAI / Gemini extraction
+
 #### Get in touch
 
 [LinkedIn](https://linkedin.com/in/osama-fattah-41b31a16b)
